@@ -6,7 +6,7 @@ Per aggiornare il sistema, aprire la console ed eseguire
 `sudo apt-get update` e `sudo apt-get upgrade`
 
 ## Passo 3 - Installare i pacchetti
-Per installare i pacchetti, apri la console ed esegui questo comando: `python -m pip install --upgrade -r requirements.txt`
+Per installare i pacchetti, apri la console ed esegui questi comandi: `python -m pip install --upgrade pip` e `python -m pip install --upgrade -r requirements.txt`
 
 
 ## Passo 4 - Clonare il bot
