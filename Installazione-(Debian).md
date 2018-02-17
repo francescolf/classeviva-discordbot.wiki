@@ -5,9 +5,8 @@ La versione di Python consigliata è la 3.5, per installarla apri la console ed 
 Per aggiornare il sistema, aprire la console ed eseguire
 `sudo apt-get update` e `sudo apt-get upgrade`
 
-## Passo 3 - Installare i pacchetti
-Per installare i pacchetti, apri la console ed esegui questi comandi: `python3.5 -m pip install --upgrade pip` e `python3.5 -m pip install --upgrade -r requirements.txt`
-
-
-## Passo 4 - Clonare il bot
+## Passo 3 - Clonare il bot
 Crea una cartella dedicata al bot, entraci attraverso la console ed esegui `git clone https://github.com/francescolf/classeviva-discordbot.git -b master`
+
+## Passo 4 - Installare i pacchetti
+Per installare i pacchetti, apri la console ed esegui questi comandi: `python3.5 -m pip install --upgrade pip` e `python3.5 -m pip install --upgrade -r requirements.txt`
