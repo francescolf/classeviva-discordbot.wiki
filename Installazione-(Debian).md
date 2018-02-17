@@ -1,5 +1,5 @@
 ## Passo 1 - Installare Python
-La versione di Python consigliata è la 3.5.4, per installarla apri la console ed esegui `sudo apt-get install python3.5`
+La versione di Python consigliata è la 3.5, per installarla apri la console ed esegui `sudo apt-get install python3.5`
 
 ## Passo 2 - Aggiornare il sistema
 Per aggiornare il sistema, aprire la console ed eseguire
