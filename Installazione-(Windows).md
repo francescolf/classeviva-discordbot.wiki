@@ -25,7 +25,7 @@ Durante l' installazione di Git, selezionare le seguenti opzioni:
 
 
 ## Passo 3 - Installare i pacchetti
-Apri terminale ed esegui questo comando: `python -m pip install --upgrade -r requirements.txt`
+Apri terminale ed esegui questo comando: `python3.5 -m pip install --upgrade -r requirements.txt`
 
 
 ## Passo 4 - Clonare il bot
