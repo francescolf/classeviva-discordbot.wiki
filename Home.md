@@ -1,1 +1,1 @@
-Welcome to the classeviva-discordbot wiki!
+Benvenuto! Scegli una pagina dal menu di sinistra
