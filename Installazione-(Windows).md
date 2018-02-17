@@ -1,13 +1,11 @@
-## Windows
-
-**Passo 1 - Installare Python**
+## Passo 1 - Installare Python
 La versione di Python consigliata è la 3.5.4, scaricabile [qui](https://www.python.org/ftp/python/3.5.4/python-3.5.4.exe).
 
 Durante l' installazione di Python, assicurarsi di barrare le due opzioni in basso (Install launcher for all users e add to PATH)
 
 # ![flag python](https://image.prntscr.com/image/4gV4jwNRR1m5TDOB1_k8ew.png)
 
-**Passo 2 - Installare Git**
+## Passo 2 - Installare Git
 Scaricare l' ultima versione di Git da [qui](http://gitforwindows.org/).
 Durante l' installazione di Git, selezionare le seguenti opzioni:
 
@@ -26,6 +24,6 @@ Durante l' installazione di Git, selezionare le seguenti opzioni:
 ![term](https://image.prntscr.com/image/BkxlKCqmQUGOFxm9AGBNLQ.png)
 
 
-**Passo 3 - Clonare il bot**
+## Passo 3 - Clonare il bot
 Crea una cartella dedicata al bot, premi il tasto destro e clicca "Git Bash here".
 Nella finestra comparsa inserire `git clone https://github.com/francescolf/classeviva-discordbot.git ClasseViva-DiscordBot -b master`
