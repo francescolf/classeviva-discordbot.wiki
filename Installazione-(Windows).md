@@ -23,14 +23,12 @@ Durante l' installazione di Git, selezionare le seguenti opzioni:
 
 ![term](https://image.prntscr.com/image/BkxlKCqmQUGOFxm9AGBNLQ.png)
 
-
-## Passo 3 - Installare i pacchetti
-Apri terminale ed esegui questo comando: `python3.5 -m pip install --upgrade -r requirements.txt`
-
-
-## Passo 4 - Clonare il bot
+## Passo 3 - Clonare il bot
 Crea una cartella dedicata al bot, premi il tasto destro e clicca "Git Bash here".
 Nella finestra comparsa inserire
 `git clone https://github.com/francescolf/classeviva-discordbot.git -b master`
 
 Puoi clonare il bot anche navigando nella cartella con il prompt dei comandi con `cd <percorso>` e infine `git clone https://github.com/francescolf/classeviva-discordbot.git -b master`
+
+## Passo 4 - Installare i pacchetti
+Apri terminale ed esegui questo comando: `python3.5 -m pip install --upgrade -r requirements.txt`
