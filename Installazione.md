@@ -3,7 +3,7 @@
 **Passo 1 - Installare Python**
 La versione di Python consigliata è la 3.5.4, scaricabile [qui](https://www.python.org/ftp/python/3.5.4/python-3.5.4.exe).
 
-Durante l' installazione di Python, assicurarsi di barrare le due opzioni in basso (Installa per tutti gli utenti e aggiungi a PATH)
+Durante l' installazione di Python, assicurarsi di barrare le due opzioni in basso (Install launcher for all users e add to PATH)
 
 # ![flag python](https://image.prntscr.com/image/4gV4jwNRR1m5TDOB1_k8ew.png)
 
