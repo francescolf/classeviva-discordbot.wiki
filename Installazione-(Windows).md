@@ -26,4 +26,5 @@ Durante l' installazione di Git, selezionare le seguenti opzioni:
 
 ## Passo 3 - Clonare il bot
 Crea una cartella dedicata al bot, premi il tasto destro e clicca "Git Bash here".
-Nella finestra comparsa inserire `git clone https://github.com/francescolf/classeviva-discordbot.git ClasseViva-DiscordBot -b master`
+Nella finestra comparsa inserire
+`git clone https://github.com/francescolf/classeviva-discordbot.git -b master`
