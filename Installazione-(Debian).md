@@ -1,8 +1,13 @@
-## Passo 1 - Aggiornare il sistema
+## Passo 1 - Installare Python
+La versione di Python consigliata è la 3.5.4, per installarla apri la console ed esegui `sudo apt-get install python3.5`
+
+## Passo 2 - Aggiornare il sistema
 Per aggiornare il sistema, aprire la console ed eseguire
 `sudo apt-get update` e `sudo apt-get upgrade`
 
-## Passo 2 - Installare le librerie
-Aprire la console ed eseguire i seguenti comandi
-`sudo apt-get install git libopus-dev libffi-dev libsodium-dev`
-`sudo apt-get install build-essential libncursesw5-dev libgdbm-dev libc6-dev zlib1g-dev libsqlite3-dev tk-dev libssl-dev openssl`
+## Passo 3 - Installare i pacchetti
+Per installare i pacchetti, apri la console ed esegui questo comando: `python -m pip install --upgrade -r requirements.txt`
+
+
+## Passo 4 - Clonare il bot
+Crea una cartella dedicata al bot, entraci attraverso la console ed esegui `git clone https://github.com/francescolf/classeviva-discordbot.git -b master`
