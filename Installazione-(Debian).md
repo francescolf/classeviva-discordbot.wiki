@@ -9,4 +9,4 @@ Per aggiornare il sistema, aprire la console ed eseguire
 Crea una cartella dedicata al bot, entraci attraverso la console ed esegui `git clone https://github.com/francescolf/classeviva-discordbot.git -b master`
 
 ## Passo 4 - Installare i pacchetti
-Per installare i pacchetti, apri la console ed esegui questi comandi: `python3.5 -m pip install --upgrade pip` e `python3.5 -m pip install --upgrade -r requirements.txt`
+Per installare i pacchetti, apri la console, entra nella cartella generata e inserisci `./agg-dip-linux.sh`
