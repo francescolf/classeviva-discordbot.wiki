@@ -31,4 +31,4 @@ Nella finestra comparsa inserire
 Puoi clonare il bot anche navigando nella cartella con il prompt dei comandi con `cd <percorso>` e infine `git clone https://github.com/francescolf/classeviva-discordbot.git -b master`
 
 ## Passo 4 - Installare i pacchetti
-Apri terminale ed esegui questo comando: `python3.5 -m pip install --upgrade -r requirements.txt`
+Apri il file `agg-dip-win.bat` e attendi
